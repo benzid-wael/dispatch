@@ -6,4 +6,6 @@ See license.txt for original license.
 Heavily modified for Django's purposes.
 """
 
+import utils.transport
+import utils.session
 from dispatch.dispatcher import Signal
